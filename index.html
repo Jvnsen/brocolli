@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <input type="checkbox" id="start-toggle">
+   <input type="checkbox" id="flip-toggle">
+   <div class="home">
+    <h1><center><p>YOW,</p>
+      <p>ANONG TAWAG SA BROCOLLI NA HINDI
+      NAGBABAGO?</p></center>
+    </h1>
+    <label for="start-toggle" class="btn">Edi...</label>
+   </div>
+   <div class="main-stage">
+    <label for="start-toggle" class="home-screen">RETURN</label>
+    <div class="card-container">
+    <div class="page" id="page1">
+      <img src="brocolli.jpg">
+    </div>
+    <div class="page" id="page2">
+      <diV class="page2-text">
+        <p>BUKOLLI</p>
+      </diV>
+        <img src="brucolli.jpg">
+    </div>
+  </div>
+  <div class="code"><p>⊍⊓v⟔⌞</p></div>
+  <audio id="back-music" src="music.mp3" loop preload="auto"></audio>
+  <label for="flip-toggle" class="btn">Flip</label>
+  </div>
+  <script>
+  const flipToggle = document.getElementById('flip-toggle');
+  const backMusic = document.getElementById('back-music');
+
+  flipToggle.addEventListener('change', () => {
+    if (flipToggle.checked) {
+      backMusic.play();
+    } else {
+      backMusic.pause();
+      backMusic.currentTime = 0;
+    }
+  });
+</script>
+</body>
+</html>
